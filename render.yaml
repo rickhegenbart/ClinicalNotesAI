@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: clinicalnotesai-synthetic-demo
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./static
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow
