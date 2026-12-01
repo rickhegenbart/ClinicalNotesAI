@@ -1,0 +1,23 @@
+{
+  "notice": "All records below are fictional and for interface demonstrations only.",
+  "clients": [
+    {"id":"demo-001","name":"Alex Morgan","type":"adult","status":"active"},
+    {"id":"demo-002","name":"Jordan Lee","type":"adult","status":"active"},
+    {"id":"demo-003","name":"Sam Carter","type":"youth","status":"review"}
+  ],
+  "notes": [
+    {"client_id":"demo-001","date":"2026-11-03","service":"Individual therapy","text":"Client described feeling more confident setting boundaries at work. They practiced a grounding exercise and identified a supportive colleague.","sentiment":0.62,"possible_emotion_cues":["confidence","hope","calm"]},
+    {"client_id":"demo-001","date":"2026-10-27","service":"Individual therapy","text":"Client reported feeling uncertain before a meeting and discussed ways to ask for support.","sentiment":0.18,"possible_emotion_cues":["uncertainty"]},
+    {"client_id":"demo-001","date":"2026-10-20","service":"Telehealth","text":"Client described a stressful week and frustration with work demands. They reviewed a plan for rest.","sentiment":-0.31,"possible_emotion_cues":["stress","frustration"]}
+  ],
+  "documents": [
+    {"client_id":"demo-001","title":"Consent for Adult Individual Therapy","status":"Signed · sample","date":"2026-10-20"},
+    {"client_id":"demo-001","title":"Consent for Telehealth Services","status":"Completed · sample","date":"2026-10-27"},
+    {"client_id":"demo-003","title":"Consent for Youth Therapy","status":"Signed · sample","date":"2026-10-14"}
+  ],
+  "services": [
+    {"name":"Individual therapy · 45 min","price":150,"billing_code":"90834"},
+    {"name":"Individual therapy · 60 min","price":190,"billing_code":"90837"}
+  ],
+  "billing": [{"invoice_id":"INV-DEMO-001","client_id":"demo-001","amount":150,"status":"Draft · sample","payer":"Sample payer"}]
+}
